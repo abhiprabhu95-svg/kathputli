@@ -1,0 +1,172 @@
+[
+ {
+  "n": 1,
+  "name": "Paper puppet",
+  "look": "Painted paper cut-outs with joints, set in front of a soft painted backdrop.",
+  "motion": "Limbs swing from their joints, poses land and settle, mouths can follow a voice.",
+  "src": "mango/s1_puppet_v3.mp4",
+  "at": 2.4
+ },
+ {
+  "n": 2,
+  "name": "Pop-up diorama",
+  "look": "A place built from standing paper layers, with real depth and light.",
+  "motion": "Layers fold up from the ground while the camera moves in between them.",
+  "src": "diorama_v3.mp4",
+  "at": 0.6
+ },
+ {
+  "n": 3,
+  "name": "Pop-up book",
+  "look": "An open book whose pages hold white-edged paper scenes.",
+  "motion": "Each page turn folds one world flat and raises the next.",
+  "src": "mango/s2_popup_v3.mp4",
+  "at": 0.5
+ },
+ {
+  "n": 4,
+  "name": "Toy theatre",
+  "look": "A small wooden stage with curtains, footlights and painted sets.",
+  "motion": "Sets slide, props drop in on strings, the curtain opens and closes.",
+  "src": "mango/s3_theatre_v3.mp4",
+  "at": 1.0
+ },
+ {
+  "n": 5,
+  "name": "Shadow theatre",
+  "look": "Patterned, coloured leather shapes against a warm lamp.",
+  "motion": "Shapes grow, blur and sharpen as they move between lamp and cloth.",
+  "src": "mango/s4_shadow_v2.mp4",
+  "at": 3.0
+ },
+ {
+  "n": 6,
+  "name": "Papercut lightbox",
+  "look": "Many layers of dark cut paper, lit from behind, one glowing accent.",
+  "motion": "The camera travels through the layers as the light changes time and mood.",
+  "src": "mango/s5_lightbox_v2.mp4",
+  "at": 0.6
+ },
+ {
+  "n": 7,
+  "name": "Folk scroll",
+  "look": "One long hand-painted scroll with a patterned border.",
+  "motion": "The scroll unrolls and each part wakes up as it comes into view.",
+  "src": "mango/s6_scroll_v2.mp4",
+  "at": 1.6
+ },
+ {
+  "n": 8,
+  "name": "Matchbox",
+  "look": "A vintage printed label: few inks, sun rays, a lettered banner, slightly off-register.",
+  "motion": "Snaps between bold poses like prints being swapped, inside a fixed frame.",
+  "src": "mango/s7_matchbox_v2.mp4",
+  "at": 1.2
+ },
+ {
+  "n": 9,
+  "name": "Comic",
+  "look": "Inked panels on a page, each one a window with depth behind it.",
+  "motion": "The camera glides from panel to panel, and things can cross the borders.",
+  "src": "mango/s8_comic_v2.mp4",
+  "at": 0.9
+ },
+ {
+  "n": 10,
+  "name": "Felt and thread",
+  "look": "Soft felt shapes with visible stitches on an embroidered cloth.",
+  "motion": "Plush parts squash and bend, thread draws lines stitch by stitch.",
+  "src": "mango/s9_felt_v1.mp4",
+  "at": 2.0
+ },
+ {
+  "n": 12,
+  "name": "Kaavad box",
+  "look": "A painted wooden cabinet with many hinged doors, every panel a picture.",
+  "motion": "Doors open one after another, each showing the next part.",
+  "src": "mango/s12_kaavad_v1.mp4",
+  "at": 1.7
+ },
+ {
+  "n": 14,
+  "name": "Tin toy",
+  "look": "Printed tin with seams, metal tabs and a hard shine.",
+  "motion": "Clockwork: winds up, rattles along, runs down.",
+  "src": "mango/s14_tin_v1.mp4",
+  "at": 0.2,
+  "still": 0.6
+ },
+ {
+  "n": 16,
+  "name": "Truck art",
+  "look": "Glossy enamel panels, borders, tassels and bold lettering on a vehicle.",
+  "motion": "The vehicle bounces and sways while its painted panels come alive.",
+  "src": "mango/s16_truck_v1.mp4",
+  "at": 2.0
+ },
+ {
+  "n": 17,
+  "name": "Pixel side-scroller",
+  "look": "16-bit pixel art with soft, blurred depth behind a crisp ground line.",
+  "motion": "The world scrolls past a walking figure; places change in one unbroken run, hits freeze and flash.",
+  "src": "pixel/side_scroller.mp4",
+  "at": 1.5
+ },
+ {
+  "n": 18,
+  "name": "Egyptian wall",
+  "look": "Flat mineral pigment in profile on cracked plaster, between coloured block borders and a band of zigzag water.",
+  "motion": "The whole wall slides past as one painting while its figures walk in stiff, even steps.",
+  "src": "mango/walls/18_egyptian_wall.mp4",
+  "at": 1.6
+ },
+ {
+  "n": 19,
+  "name": "Haveli fresco",
+  "look": "Fine fresco painting on worn lime plaster, with tile borders and flowered arches, after the painted houses of Shekhawati.",
+  "motion": "The wall runs past and everything painted on it stirs: figures, birds, wheels.",
+  "src": "mango/walls/19_haveli_fresco.mp4",
+  "at": 2.6
+ },
+ {
+  "n": 20,
+  "name": "Warli mud wall",
+  "look": "White rice-paint figures of triangles and lines on red mud, after the Warli painting of Maharashtra.",
+  "motion": "Stiff little drawings hop, tilt and turn in step as the wall slides by.",
+  "src": "mango/walls/20_warli_mud_wall.mp4",
+  "at": 2.4
+ },
+ {
+  "n": 21,
+  "name": "Street cartoon",
+  "look": "Bold ink outlines and flat colour, with a deep, layered town behind.",
+  "motion": "Fast and springy: big stretches, squashes and puffs over a scrolling world.",
+  "src": "mango/walls/21_street_cartoon.mp4",
+  "at": 2.9,
+  "still": 1.3
+ },
+ {
+  "n": 22,
+  "name": "Rubber hose",
+  "look": "Black and white 1930s cartoon with noodle limbs, pie eyes and white gloves.",
+  "motion": "Everything bounces on the beat, even the trees and houses.",
+  "src": "mango/walls/22_rubber_hose.mp4",
+  "at": 1.0
+ },
+ {
+  "n": 23,
+  "name": "Ink brush",
+  "look": "Wet black brushwork on rice paper with one touch of colour.",
+  "motion": "Strokes breathe, trails and splashes follow the action, then it all goes still.",
+  "src": "mango/walls/23_ink_brush.mp4",
+  "at": 2.6
+ },
+ {
+  "n": 24,
+  "name": "Clay",
+  "look": "Hand-pressed clay with thumbprints, lit like a tabletop set.",
+  "motion": "Stop-motion: small steps, tiny shivers, real shadows on every piece.",
+  "src": "mango/walls/24_clay.mp4",
+  "at": 1.2
+ }
+]

@@ -1,0 +1,5 @@
+{
+  "name": "kathputli",
+  "owner": { "name": "abhiprabhu95-svg" },
+  "plugins": [{ "name": "kathputli", "source": "./", "description": "Painted puppets animated in code: 21 looks, lip sync, no video-generation credits." }]
+}

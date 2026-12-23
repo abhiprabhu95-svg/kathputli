@@ -1,0 +1,66 @@
+<!DOCTYPE html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kathputli styles</title><style>
+@font-face{font-family:Rozha;src:url(data:font/woff2;base64,{{ROZHA}}) format("woff2")}
+@font-face{font-family:Mukta;font-weight:500;src:url(data:font/woff2;base64,{{MUKTA5}}) format("woff2")}
+@font-face{font-family:Mukta;font-weight:700;src:url(data:font/woff2;base64,{{MUKTA7}}) format("woff2")}
+*{box-sizing:border-box;margin:0}
+:root{--bg:#eceae5;--tile:#fff;--ink:#231a17;--soft:#675f59;--lac:#b5331b;--deep:#8e2212;--haldi:#f0a91b;--cream:#fdf0d5;--r:22px;--g:14px}
+body{background:var(--bg);color:var(--ink);font:500 17px/1.42 Mukta,"Segoe UI",system-ui,sans-serif;padding:clamp(12px,2vw,28px)}
+main{display:grid;grid-template-columns:repeat(auto-fill,minmax(172px,1fr));gap:var(--g);max-width:1480px;margin:auto}
+/* the sign: Devanagari letters and one puppet, all hung from the same bar */
+#sign{--h:240px;grid-column:1/-1;position:relative;height:var(--h);border-radius:var(--r);background:var(--lac);overflow:hidden;display:flex;align-items:stretch;padding:0 clamp(18px,3vw,44px)}
+#sign svg{height:100%;display:block;overflow:visible;flex:none;position:relative}
+#bar{position:absolute;left:0;right:0;top:calc(var(--h)*.1625);height:calc(var(--h)*.042);background:var(--haldi);z-index:1}
+#bar::after{content:"";position:absolute;inset:auto 0 0;height:28%;background:#c97f0c}
+#word text{font:170px Rozha;fill:var(--cream)}
+#name{align-self:flex-end;margin:0 auto 0 clamp(18px,2.6vw,40px);padding-bottom:calc(var(--h)*.27);color:var(--cream);position:relative}
+#name h1{font:400 clamp(34px,4.2vw,62px)/1 Rozha,serif;letter-spacing:.005em}#name p{margin-top:8px;font-size:18px;line-height:1.3;color:#ffdcae}
+#big{grid-column:span 3;grid-row:span 2;background:var(--tile);border-radius:var(--r);padding:14px;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:24px}
+#big video{width:100%;height:100%;object-fit:cover;border-radius:14px;display:block;min-height:0}
+#txt{display:flex;flex-direction:column;padding:10px 10px 6px 0}h2{font:400 clamp(28px,2.6vw,40px)/1.05 Rozha,serif;text-wrap:balance}
+#num{color:var(--lac);font-size:21px;font-weight:700;line-height:1.2;margin-bottom:4px}dl{margin-top:20px;display:grid;gap:16px}dt{font-weight:700}dd{color:var(--soft)}
+#use{all:unset;box-sizing:border-box;cursor:pointer;margin-top:auto;background:var(--lac);color:#fff;font-weight:700;text-align:center;padding:13px 16px;border-radius:12px;transition:background .15s}#use:hover{background:var(--deep)}
+.c{all:unset;box-sizing:border-box;cursor:pointer;background:var(--tile);border-radius:var(--r);padding:8px 8px 0;display:block;box-shadow:0 0 0 0 var(--lac);transition:box-shadow .15s}
+.c video{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:15px;display:block}.c span{display:flex;gap:9px;padding:9px 6px 10px;font-weight:700;font-size:16px;line-height:1.3}.c b{color:var(--soft);font-variant-numeric:tabular-nums}
+.c:hover{box-shadow:0 0 0 2px #cfc6ba}.c[aria-pressed=true]{box-shadow:0 0 0 3px var(--lac)}.c[aria-pressed=true] b{color:var(--lac)}:focus-visible{outline:3px solid var(--ink)!important;outline-offset:3px}
+@media(max-width:1180px){#sign{--h:calc((100vw - 350px)/3.55)}}
+@media(max-width:760px){#sign{--h:calc((100vw - 58px)/3.55);height:calc(var(--h) + 66px);padding:0 14px;justify-content:space-between}#sign svg{height:var(--h)}#name{position:absolute;left:0;bottom:0;margin:0;padding:0 18px 14px}#name h1{font-size:30px}#name p{font-size:16px;margin-top:3px}}
+@media(max-width:620px){main{grid-template-columns:1fr 1fr;--g:10px;gap:10px}
+#big{grid-column:1/-1;grid-row:auto;grid-template-columns:42% 1fr;gap:14px;padding:10px}#big video{aspect-ratio:9/16;height:auto}dl{gap:9px;margin-top:10px;font-size:15px;line-height:1.35}h2{font-size:25px}#txt{padding:4px 4px 0 0}#use{margin-top:12px;padding:11px 8px;font-size:15px}}
+@media(prefers-reduced-motion:reduce){.c,#use{transition:none}}</style>
+<main><header id="sign"><div id="bar"></div>
+<svg id="word" viewBox="0 0 {{WW}} 240" style="aspect-ratio:{{WW}}/240" role="img" aria-label="कठपुतली">{{LETTERS}}</svg>
+<div id="name"><h1>Kathputli</h1><p>{{COUNT}} looks. Pick one.</p></div>
+<svg id="pup" viewBox="0 0 250 240" style="aspect-ratio:250/240" aria-hidden="true">
+<g stroke="#fdf0d5" stroke-width="1.6" fill="none"><path id="s0"/><path id="s1"/><path id="s2"/></g>
+<g id="body"><g transform="translate(0 24)">
+ <g id="armL"><path d="M0-8 L48-6 Q53 0 48 7 L0 9Z" fill="#26356b"/><path d="M41-7h7v14h-7z" fill="#f0a91b"/><path d="M48-5 Q62-7 64 0 Q62 6 48 5Z" fill="#c78447"/></g>
+ <g id="armR"><path d="M0-8 L48-6 Q53 0 48 7 L0 9Z" fill="#26356b"/><path d="M41-7h7v14h-7z" fill="#f0a91b"/><path d="M48-5 Q62-7 64 0 Q62 6 48 5Z" fill="#c78447"/></g>
+ <g id="skirt"><path d="M108 142 L142 142 Q160 178 184 199 Q125 211 66 199 Q90 178 108 142Z" fill="#fdf0d5"/>
+ <path d="M108 142h7Q104 180 88 203Q76 201 66 199Q90 178 108 142Z M122 142h6Q132 180 138 206Q125 206.5 112 206Q118 180 122 142Z M135 142h7Q160 178 184 199Q174 201.5 162 203Q146 180 135 142Z" fill="#26356b"/>
+ <path d="M66 199 Q125 211 184 199 L178 193 Q125 204 72 193Z" fill="#f0a91b"/></g>
+ <path d="M106 112 Q125 106 144 112 L143 146 Q125 151 107 146Z" fill="#26356b"/><path d="M121 109h8l1 40h-10z" fill="#f0a91b"/><path d="M106 141 Q125 147 144 141 L143 149 Q125 155 107 149Z" fill="#fdf0d5"/>
+ <g id="head"><path d="M118 100h14v13h-14z" fill="#a96a34"/>
+ <path d="M101 72 Q101 60 125 60 Q149 60 149 72 Q149 96 134 106 Q125 111 116 106 Q101 96 101 72Z" fill="#c78447"/>
+ <path d="M104 79 Q111 71 121 79 Q112 85 104 79Z M129 79 Q139 71 146 79 Q138 85 129 79Z" fill="#fff"/><circle id="eL" cx="113" cy="78.5" r="3.3" fill="#231a17"/><circle id="eR" cx="137.5" cy="78.5" r="3.3" fill="#231a17"/>
+ <path d="M103 74 Q112 66 122 74 M128 74 Q138 66 147 74" stroke="#231a17" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M125 77 L122 90 Q125 92 128 90" stroke="#8a5122" stroke-width="1.8" fill="none" stroke-linejoin="round"/>
+ <path d="M125 93 Q115 90 108 95 Q101 98 98 90 Q97 101 108 101 Q118 101 125 96 Q132 101 142 101 Q153 101 152 90 Q149 98 142 95 Q135 90 125 93Z" fill="#231a17"/><path d="M121 102 Q125 104 129 102" stroke="#8e2212" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+ <path d="M96 70 Q94 50 108 45 Q125 38 142 45 Q156 50 154 70 Q125 58 96 70Z" fill="#f0a91b"/><path d="M99 57 Q124 41 151 55 M103 50 Q124 38 146 48" stroke="#c97f0c" stroke-width="2.2" fill="none"/><path d="M96 70 Q125 58 154 70 L153 64 Q125 52 97 64Z" fill="#fdf0d5"/><path d="M125 50 l5 7 -5 7 -5-7z" fill="#26356b"/></g>
+</g></g></svg></header>
+<section id="big" aria-live="polite"><video id="bv" muted loop playsinline autoplay></video><div id="txt"><div id="num"></div><h2 id="nm"></h2><dl><div><dt>Look</dt><dd id="lk"></dd></div><div><dt>Movement</dt><dd id="mv"></dd></div></dl><button id="use"></button></div></section></main>
+<script>const D={{DATA}},$=i=>document.getElementById(i),m=document.querySelector("main");let cur,cue=()=>{};
+/* the strings: every letter, both arms, head and body are springs, so any pull settles by itself */
+(()=>{const still=matchMedia("(prefers-reduced-motion:reduce)").matches,L=[...document.querySelectorAll("#word g")],sp=(k,d,x=0)=>({x,v:0,to:x,k,d}),
+ A=L.map((_,i)=>sp(70-i*4,2.6)),P={l:sp(60,4.5,152),r:sp(60,4.5,28),b:sp(38,2.4),h:sp(80,5),y:sp(120,7),e:sp(90,14)};let on=0,last=0;
+ const draw=()=>{L.forEach((g,i)=>g.setAttribute("transform",`rotate(${A[i].x} ${g.dataset.x} 44)`));const R=Math.PI/180,y=P.y.x,b=P.b.x,rot=(px,py)=>{const c=Math.cos(b*R),s=Math.sin(b*R),x=px-125,q=py-44;return[125+x*c-q*s,44+x*s+q*c+y]};
+  $("body").setAttribute("transform",`translate(0 ${y}) rotate(${b} 125 44)`);$("armL").setAttribute("transform",`translate(110 119) rotate(${P.l.x})`);$("armR").setAttribute("transform",`translate(140 119) rotate(${P.r.x})`);$("head").setAttribute("transform",`rotate(${P.h.x} 125 108)`);$("skirt").setAttribute("transform",`rotate(${-b*.6} 125 142)`);
+  $("eL").setAttribute("cx",113+P.e.x);$("eR").setAttribute("cx",137.5+P.e.x);
+  const hand=(sx,a)=>rot(sx+58*Math.cos(a*R),143+58*Math.sin(a*R)),st=(id,x,p)=>$(id).setAttribute("d",`M${x} 44 L${p[0].toFixed(1)} ${p[1].toFixed(1)}`);st("s0",62,hand(110,P.l.x));st("s1",188,hand(140,P.r.x));st("s2",125,rot(125,68))};
+ const all=[...A,...Object.values(P)],tick=t=>{let dt=Math.min(.033,(t-last)/1000||.016),mv=0;last=t;for(let n=0;n<2;n++)for(const s of all){s.v+=((s.to-s.x)*s.k-s.v*s.d)*dt/2;s.x+=s.v*dt/2}for(const s of all)mv=Math.max(mv,Math.abs(s.v),Math.abs(s.to-s.x));draw();on=mv>.04?requestAnimationFrame(tick):0},go=()=>{if(!on&&!still){last=performance.now();on=requestAnimationFrame(tick)}};
+ let rest;const pose=(l,r,ms)=>{P.l.to=l;P.r.to=r;clearTimeout(rest);rest=setTimeout(()=>{P.l.to=152;P.r.to=28;P.e.to=0;P.h.to=0;go()},ms)};
+ cue=n=>{if(still)return;const k=n%2?1:-1;P.y.v=-150;P.b.v=k*26;P.h.v=-k*60;pose(k>0?205:168,k>0?12:-25,620);A.forEach((a,i)=>a.v+=(i%2?1:-1)*k*9);go()};
+ $("sign").addEventListener("pointermove",e=>{if(still)return;L.forEach((g,i)=>{const r=g.getBoundingClientRect();if(e.clientX>r.left&&e.clientX<r.right)A[i].v+=Math.max(-7,Math.min(7,e.movementX*.6))});const q=$("pup").getBoundingClientRect(),x=(e.clientX-q.left-q.width/2)/q.width;P.e.to=Math.max(-3.5,Math.min(3.5,x*5));P.h.to=Math.max(-5,Math.min(5,x*6));if(Math.abs(x)<.6)x<0?pose(212,28,900):pose(152,-32,900);go()});
+ draw();if(!still){A.forEach((a,i)=>{a.x=(i%2?1:-1)*3.2});P.b.v=18;P.l.x=200;P.r.x=-20;go()}})();
+const pick=(s,hop)=>{cur=s;$("bv").poster=s.p;$("bv").src=s.v;$("bv").play().catch(()=>{});$("num").textContent=s.n;$("nm").textContent=s.name;$("lk").textContent=s.look;$("mv").textContent=s.motion;$("use").textContent="Copy this pick";document.querySelectorAll(".c").forEach(c=>c.setAttribute("aria-pressed",+c.dataset.n===s.n));if(hop)cue(s.n)};
+D.forEach(s=>{const c=document.createElement("button");c.className="c";c.dataset.n=s.n;c.innerHTML='<video muted loop playsinline autoplay></video><span><b></b><i style="font-style:normal"></i></span>';const v=c.firstChild;v.muted=true;v.poster=s.p;v.src=s.v;v.play().catch(()=>{});c.querySelector("b").textContent=s.n;c.querySelector("i").textContent=s.name;c.onclick=()=>{pick(s,1);if(innerWidth<=620)scrollTo({top:0,behavior:"smooth"})};m.append(c)});
+$("bv").muted=true;pick(D[0]);
+$("use").onclick=async()=>{const t="Style "+cur.n+", "+cur.name;try{await navigator.clipboard.writeText(t)}catch{const a=document.createElement("textarea");a.value=t;document.body.append(a);a.select();document.execCommand("copy");a.remove()}$("use").textContent="Copied, paste it in the chat";cue(cur.n+1)};</script></html>

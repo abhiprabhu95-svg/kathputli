@@ -1,0 +1,12 @@
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+.hyperframes/
+skills/kathputli/engine/lib/gsap.min.js
+examples/*/assets/*.min.js
+examples/*/audio/
+examples/**/*.mp4
+guard_*.jpg
+*_sheet.jpg
+*.log

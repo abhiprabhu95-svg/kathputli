@@ -1,0 +1,8 @@
+{
+  "name": "kathputli",
+  "version": "1.0.0",
+  "description": "Painted puppets animated in code. An image model paints the parts once, HyperFrames and three.js move them: paper puppets, dioramas, shadow theatre, moving walls and sprite side-scrollers in 21 looks, with Hindi and English lip sync and a joint guard.",
+  "author": { "name": "abhiprabhu95-svg" },
+  "license": "MIT",
+  "keywords": ["animation", "puppet", "cut-out", "sprite-sheet", "threejs", "hyperframes", "lip-sync", "hindi", "nano-banana"]
+}

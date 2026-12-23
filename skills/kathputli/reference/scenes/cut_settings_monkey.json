@@ -1,0 +1,2 @@
+{"name":"mirchi","parts":"monkey_parts.png","faces":"monkey_faces.png","out":"mirchi","rows":[3,7],"order":["head","torso","scarf","arm","leg","tail","handOpen","handReach","handFist","handPoint"],
+"fade":{"arm":[0.03,0.2]},"mouth":[0.5,0.72,0.25,0.12],"eyes":[[0.36,0.57],[0.64,0.57]],"eye_r":0.095,"eyebox":[0.155,0.55,0.2]}

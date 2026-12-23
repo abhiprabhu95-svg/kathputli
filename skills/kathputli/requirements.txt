@@ -1,0 +1,6 @@
+numpy
+opencv-python
+scipy
+pillow
+soundfile
+pyloudnorm
