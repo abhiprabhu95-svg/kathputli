@@ -13,5 +13,5 @@ def start(d, seconds, engine):
     if not os.path.exists(f"{d}/audio/mix.wav"): subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo", "-t", str(seconds), f"{d}/audio/mix.wav"], check=True)
 if __name__ == "__main__":                                  # python kit.py libs <scene folder> : libraries and a silent track for a scene that already has its page
     import sys, re
-    d = sys.argv[2]; os.makedirs(f"{d}/assets", exist_ok=True); h = open(f"{d}/index.html", encoding="utf-8").read(); keep = {f: open(f"{d}/{f}", encoding="utf-8").read() for f in os.listdir(d) if f.endswith((".js", ".html"))}
-    start(d, re.search(r'data-duration="([\d.]+)"', h)[1], []); [open(f"{d}/{f}", "w", encoding="utf-8").write(t) for f, t in keep.items()]; print("ready:", d)
+    d = sys.argv[2]; os.makedirs(f"{d}/assets", exist_ok=True); h = open(f"{d}/index.html", encoding="utf-8").read(); keep = {f: open(f"{d}/{f}", "rb").read() for f in os.listdir(d) if f.endswith((".js", ".html"))}
+    start(d, re.search(r'data-duration="([\d.]+)"', h)[1], []); [open(f"{d}/{f}", "wb").write(t) for f, t in keep.items()]; print("ready:", d)

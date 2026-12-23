@@ -5,7 +5,7 @@ python tools/picker.py --cut [--lab D] also cut previews from finished films. `s
 The branding lives in styles/brand/template.html; its fonts are embedded."""
 import json, base64, subprocess as S, sys, os
 from PIL import Image, ImageDraw, ImageFont
-H = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "styles"); B = f"{H}/brand"; LAB = sys.argv[sys.argv.index("--lab") + 1] if "--lab" in sys.argv else os.environ.get("KATHPUTLI_LAB", os.path.expanduser("~/Videos/sprite-lab"))
+H = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "styles"); B = f"{H}/brand"; LAB = sys.argv[sys.argv.index("--lab") + 1] if "--lab" in sys.argv else os.environ.get("KATHPUTLI_LAB", os.path.expanduser("~/Videos/kathputli"))
 L = json.load(open(f"{H}/styles.json", encoding="utf-8")); LEN = 4; os.makedirs(f"{H}/clips", exist_ok=True)
 for s in L:
     f = f"{H}/clips/{s['n']:02d}.mp4"; src = os.path.join(LAB, s.get("src", "?"))
